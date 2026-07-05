@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments and Secrets
+.env
+venv/
+env/
+
+# Uploaded test files (Taki tumhari test CSVs upload na hon)
+uploads/

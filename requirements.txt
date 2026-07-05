@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+SQLAlchemy
+psycopg2-binary
+celery
+redis
+pandas
+python-dotenv
+google-generativeai>=0.5.4
+python-multipart
